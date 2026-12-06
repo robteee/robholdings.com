@@ -90,7 +90,7 @@ Documentation is maintained separately from public-facing website content where 
 
 Examples include:
 
-- `projects/home-server/README.md` — BobbyOs hardware, networking, services, and remote access
+- `home-server.md` — BobbyOs hardware, networking, services, and remote access
 - `infrastructure.md` — domain, DNS, hosting, email, and development workflow
 
 Individual projects may eventually have dedicated repositories or documentation as they become more complex.
