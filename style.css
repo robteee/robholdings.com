@@ -419,48 +419,6 @@ section:not(.hero) p {
     font-size: clamp(3.5rem, 18vw, 5rem);
   }
 }
-/* =========================
-   Footer
-========================= */
-
-footer {
-  border-top: 1px solid var(--border);
-}
-
-.footer-inner {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 2rem;
-
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  align-items: center;
-
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.footer-inner > :nth-child(2) {
-  text-align: center;
-}
-
-.footer-inner > :last-child {
-  text-align: right;
-}
-
-@media (max-width: 700px) {
-  .footer-inner {
-    padding: 1.5rem 1.25rem;
-    grid-template-columns: 1fr;
-    gap: 0.5rem;
-    text-align: center;
-  }
-
-  .footer-inner > :last-child {
-    text-align: center;
-  }
-}
-
 /* Back to top */
 .back-to-top {
   position: fixed;

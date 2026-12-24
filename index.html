@@ -122,6 +122,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 
+  <link rel="stylesheet" href="footer.css">
 </head>
 
 <body>
@@ -417,19 +418,20 @@ My background spans enterprise websites, hundreds of local business sites, platf
   </dl>
 </section>  
   </main>
-<footer>
-  <div class="footer-inner">
-    <p>© 2026 Rob Taylor</p>
-
-   <a id="footer-email" href="#">Email</a>
-
-    <a href="https://www.linkedin.com/in/robertmichaeltaylor/"
-       target="_blank"
-       rel="noopener noreferrer">
-      LinkedIn ↗
-    </a>
+<footer class="rh-footer rh-footer--three-column">
+  <div class="rh-footer__inner">
+    <p>© <span data-rh-year>2026</span> Rob Holdings</p>
+    <a class="rh-footer__contact" id="footer-email" href="#">Email</a>
+    <div class="rh-footer__links">
+      <a href="https://www.linkedin.com/in/robertmichaeltaylor/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
   </div>
 </footer>
+<script>
+  document.querySelectorAll("[data-rh-year]").forEach(function (year) {
+    year.textContent = new Date().getFullYear();
+  });
+</script>
 <button class="back-to-top" aria-label="Back to top" title="Back to top">
   ↑
 </button>
